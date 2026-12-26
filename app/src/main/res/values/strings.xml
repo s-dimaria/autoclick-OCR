@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Dokkan EZA Helper</string>
+    <string name="service_description">Esegue tap automatici sulle schermate EZA quando il gioco è in primo piano.</string>
+    <string name="auto_start">AVVIA\nAUTO</string>
+    <string name="auto_active">AUTO\nATTIVO</string>
+    <string name="auto_paused">IN\nPAUSA</string>
+    <string name="auto_pause">Ⅱ</string>
+    <string name="auto_resume">▶</string>
+    <string name="auto_accessibility_start">Avvia automazione</string>
+    <string name="auto_accessibility_active">Ferma automazione</string>
+    <string name="auto_accessibility_paused">Automazione in pausa</string>
+    <string name="auto_accessibility_pause">Metti in pausa</string>
+    <string name="auto_accessibility_resume">Riprendi automazione</string>
+    <string name="auto_accessibility_close">Chiudi Dokkan EZA Helper</string>
+    <string name="auto_sequence_tag">EZA\n01</string>
+    <string name="auto_sequence_choose">Scegli la sequenza da eseguire</string>
+    <string name="auto_sequence_active">Sequenza attiva: %1$s. Tocca per cambiarla</string>
+    <string name="custom_sequence_tag">SEQ\n%1$02d</string>
+</resources>

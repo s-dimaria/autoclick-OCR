@@ -1,0 +1,15 @@
+<resources>
+    <style name="Base.Theme.DokkanEzaHelper" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">@color/dokkan_background</item>
+        <item name="android:statusBarColor">@color/dokkan_background</item>
+        <item name="android:navigationBarColor">@color/dokkan_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="colorPrimary">@color/dokkan_gold</item>
+        <item name="colorSecondary">@color/dokkan_orange</item>
+        <item name="colorSurface">@color/dokkan_surface</item>
+        <item name="android:colorAccent">@color/dokkan_gold</item>
+    </style>
+
+    <style name="Theme.DokkanEzaHelper" parent="Base.Theme.DokkanEzaHelper" />
+</resources>

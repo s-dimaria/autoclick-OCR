@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="dokkan_background">#FF101522</color>
+    <color name="dokkan_surface">#FF202A3B</color>
+    <color name="dokkan_surface_light">#FF34445D</color>
+    <color name="dokkan_gold">#FFFFD54F</color>
+    <color name="dokkan_orange">#FFFF7A18</color>
+    <color name="dokkan_red">#FFD72E32</color>
+    <color name="dokkan_text_muted">#FFB7C2D2</color>
+</resources>
